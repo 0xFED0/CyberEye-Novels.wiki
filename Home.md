@@ -1,1 +1,1 @@
-Migrate to use github.io pages.
+Migrated to use github.io pages.
