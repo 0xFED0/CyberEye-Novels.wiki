@@ -1,1 +1,1 @@
-Welcome to the CyberEye-Novels wiki!
+Migrate to use github.io pages.
